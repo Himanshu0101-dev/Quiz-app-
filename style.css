@@ -1,0 +1,73 @@
+body {
+  background: radial-gradient(circle at top left, #1a1a1a, #000);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+  margin: 0;
+}
+
+.quiz-container {
+  background: rgba(20, 20, 20, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff inset;
+  width: 420px;
+  transition: box-shadow 0.3s ease;
+}
+
+.quiz-container:hover {
+  box-shadow: 0 0 30px #0ff, 0 0 60px #0ff inset;
+}
+
+h2 {
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px #0ff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 15px 0;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+li:hover {
+  background: rgba(0, 255, 255, 0.1);
+  transform: scale(1.02);
+  box-shadow: 0 0 10px #0ff;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+  accent-color: cyan;
+}
+
+button {
+  background: #0ff;
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #0ff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #00ffffaa;
+  color: #111;
+  box-shadow: 0 0 20px #0ff, 0 0 30px #0ff inset;
+}
